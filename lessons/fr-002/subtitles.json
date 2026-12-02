@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Bonjour !",
+    "lang": "fr",
+    "start": 0.0,
+    "end": 1.896
+  },
+  {
+    "text": "您好！",
+    "lang": "zh",
+    "start": 2.396,
+    "end": 4.268
+  },
+  {
+    "text": "Je voudrais une baguette.",
+    "lang": "fr",
+    "start": 4.768,
+    "end": 7.36
+  },
+  {
+    "text": "我想要一條法國長棍麵包。",
+    "lang": "zh",
+    "start": 7.86,
+    "end": 11.34
+  },
+  {
+    "text": "Je peux payer par carte ?",
+    "lang": "fr",
+    "start": 11.84,
+    "end": 14.552
+  },
+  {
+    "text": "我可以刷卡嗎？",
+    "lang": "zh",
+    "start": 15.052,
+    "end": 17.428
+  }
+]

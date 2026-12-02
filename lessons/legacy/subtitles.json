@@ -1,0 +1,68 @@
+[
+  {
+    "text": "歡迎回到法文課程。",
+    "lang": "zh",
+    "start": 0.0,
+    "end": 2.952
+  },
+  {
+    "text": "Bonjour !",
+    "lang": "fr",
+    "start": 3.452,
+    "end": 5.324
+  },
+  {
+    "text": "Bonjour !",
+    "lang": "fr",
+    "start": 5.824,
+    "end": 7.696
+  },
+  {
+    "text": "您好！",
+    "lang": "zh",
+    "start": 8.196,
+    "end": 10.068
+  },
+  {
+    "text": "Vous désirez ?",
+    "lang": "fr",
+    "start": 10.568,
+    "end": 12.512
+  },
+  {
+    "text": "請問您需要什麼？",
+    "lang": "zh",
+    "start": 13.012,
+    "end": 15.58
+  },
+  {
+    "text": "Je voudrais un café.",
+    "lang": "fr",
+    "start": 16.08,
+    "end": 18.48
+  },
+  {
+    "text": "Je voudrais un café.",
+    "lang": "fr",
+    "start": 18.98,
+    "end": 21.38
+  },
+  {
+    "text": "我想要一杯咖啡。",
+    "lang": "zh",
+    "start": 21.88,
+    "end": 24.448
+  },
+  {
+    "text": "Je voudrais un croissant.",
+    "lang": "fr",
+    "start": 24.948,
+    "end": 27.372
+  },
+  {
+    "text": "我想要一個可頌。",
+    "lang": "zh",
+    "start": 27.872,
+    "end": 30.392
+  }
+]
