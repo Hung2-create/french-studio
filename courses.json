@@ -1,0 +1,14 @@
+[
+  {
+    "title": "咖啡廳點餐",
+    "lang": "fr",
+    "path": "lessons/legacy/index.html",
+    "minutes": 0.5
+  },
+  {
+    "title": "麵包店購物",
+    "lang": "fr",
+    "path": "lessons/fr-002/index.html",
+    "minutes": 0.3
+  }
+]
